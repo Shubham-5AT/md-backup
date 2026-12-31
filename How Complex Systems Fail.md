@@ -1,3 +1,6 @@
+---
+order: 2
+---
 [https://how.complexsystems.fail/](https://how.complexsystems.fail/)
 
 - Complex systems are inherently dangerous Systems like hospitals, airplanes and power plants naturally involve risks.

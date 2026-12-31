@@ -1,0 +1,16 @@
+---
+order: 4
+---
+[https://saiyameh.bearblog.dev/docs/](https://saiyameh.bearblog.dev/docs/)
+
+[https://saiyameh.blogspot.com/2026/04/ai.html](https://saiyameh.blogspot.com/2026/04/ai.html)
+
+[https://medium.com/@devdhanadiya07/building-http-from-scratch-using-tcp-f21fbe46fd5b](https://medium.com/@devdhanadiya07/building-http-from-scratch-using-tcp-f21fbe46fd5b)
+
+[https://github.com/codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)
+
+[https://www.mayankpratapsingh.in/projects](https://www.mayankpratapsingh.in/projects)
+
+[https://gobyexample.com/variables](https://gobyexample.com/variables)
+
+[https://x.com/lukgpt/status/2110875977127469419?trk=feed\_main-feed-card\_feed-article-content](https://x.com/lukgpt/status/2110875977127469419?trk=feed_main-feed-card_feed-article-content)
