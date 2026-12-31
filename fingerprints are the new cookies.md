@@ -1,5 +1,6 @@
 ---
 order: 1
+icon: lucide:FingerprintPattern:default
 ---
 [https://royfish.dev/fingerprints-are-the-new-cookies](https://royfish.dev/fingerprints-are-the-new-cookies)
 

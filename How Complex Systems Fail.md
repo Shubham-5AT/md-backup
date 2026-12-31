@@ -1,5 +1,6 @@
 ---
 order: 2
+icon: lucide:BuildingComplex:default
 ---
 [https://how.complexsystems.fail/](https://how.complexsystems.fail/)
 

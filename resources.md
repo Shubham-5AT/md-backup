@@ -1,5 +1,6 @@
 ---
 order: 4
+icon: lucide:BookA:default
 ---
 [https://saiyameh.bearblog.dev/docs/](https://saiyameh.bearblog.dev/docs/)
 

@@ -1,3 +1,6 @@
+---
+icon: lucide:Airplay:default
+---
 [https://www.copetti.org/writings/consoles/playstation/](https://www.copetti.org/writings/consoles/playstation/)
 
 ### Cpu - **Sony CXD8530BQ**
