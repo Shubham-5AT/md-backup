@@ -3,3 +3,6 @@ order: 5
 icon: .assets/external-rust-is-a-multi-paradigm-system-1798800500207.png
 cover: https://picsum.photos/seed/lzpmofgr/1800/1200
 ---
+2 Methods to create - 
+
+1.
