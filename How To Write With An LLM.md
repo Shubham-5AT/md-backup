@@ -16,4 +16,5 @@ icon: ✍️
 
 ### What should u actually use AI for??
 
-1.
+1. Find unnecessary sentences and paragraphs.
+2.
