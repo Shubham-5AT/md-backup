@@ -1,7 +1,8 @@
 ---
 order: 6
 icon: ✍️
-cover: https://picsum.photos/seed/d4vorcri/1800/1200
+cover: https://picsum.photos/seed/i1snwrwc/1800/1200
+coverY: 94
 ---
 ## Rules
 
