@@ -16,5 +16,5 @@ rustc hello.rs --edition 2024
 - commands
 
 ```rust
-
+cargo new hello_cargo
 ```
