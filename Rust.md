@@ -25,3 +25,5 @@ cargo check
 # to run
 cargo run
 ```
+
+![image](.assets/image-1798801320702.png)
