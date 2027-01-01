@@ -51,3 +51,5 @@ io::stdin()
 
 -  `.read_line(&mut guess)` This reads the line entered by the user.
 - &amp;mut guess -&gt; means we are allowing `read_line()` to modify our `guess` variable.
+- `.expect("Failed to read line”)`-&gt;This handles a possible error.
+-
