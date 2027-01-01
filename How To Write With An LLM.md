@@ -17,4 +17,7 @@ icon: ✍️
 ### What should u actually use AI for??
 
 1. Find unnecessary sentences and paragraphs.
-2.
+2. Detect excessive passive voice.
+3. Identify poor paragraph ordering.
+4. Highlight unclear explanations.
+5.
