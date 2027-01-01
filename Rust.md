@@ -28,4 +28,5 @@ cargo run
 
 ## Guessing Game
 
-- use ***std::io -&gt;***
+- use ***std::io -&gt; standard library for input and output***
+-
