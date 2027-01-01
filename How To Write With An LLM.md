@@ -8,4 +8,7 @@ icon: ✍️
    1. write everything yourself
    2. ur original writing is what tells about ur personality and voice
    3. AI sounds overly polished and artificial 
-2.
+2. never seen **encouragement from Ai** 
+   1. it will always praise ur work
+   2. ask for weakness and poor structure and unclear sentences
+   3.
