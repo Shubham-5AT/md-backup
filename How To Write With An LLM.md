@@ -20,4 +20,7 @@ icon: ✍️
 2. Detect excessive passive voice.
 3. Identify poor paragraph ordering.
 4. Highlight unclear explanations.
-5.
+
+
+
+### Complete flow
