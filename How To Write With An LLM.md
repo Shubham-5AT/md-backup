@@ -24,3 +24,19 @@ icon: ✍️
 
 
 ### Complete flow
+
+1. **Write your first draft yourself.**
+
+   Don't use AI to generate it.
+2. **Ask AI to find problems.**
+
+   Don't ask it to rewrite everything.
+3. **Make your own revisions.**
+
+   Keep your own words and writing style.
+4. **Compare original and revised versions.**
+
+   Ask another AI session to judge which is clearer.
+5. **Use your own judgment.**
+
+   Don't blindly accept every suggestion.
