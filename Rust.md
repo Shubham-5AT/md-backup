@@ -28,6 +28,4 @@ cargo run
 
 ## Guessing Game
 
-![image](.assets/image-1798801356955.png)
-
 - use ***std::io -&gt;***
