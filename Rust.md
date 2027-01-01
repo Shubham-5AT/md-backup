@@ -48,3 +48,6 @@ io::stdin()
     .read_line(&mut guess)
     .expect("Failed to read line");
 ```
+
+-  `.read_line(&mut guess)` This reads the line entered by the user.
+-
