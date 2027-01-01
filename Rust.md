@@ -17,4 +17,7 @@ rustc hello.rs --edition 2024
 
 ```rust
 cargo new hello_cargo
+
+# to run
+cargo run
 ```
