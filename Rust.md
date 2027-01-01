@@ -29,7 +29,8 @@ cargo run
 # Guessing Game
 
 - use ***std::io -&gt; standard library for input and output***
-- ***creating variables -&gt;***
+
+### ***creating variables***
 
 ```rust
 let mut guess = String::new();
@@ -39,4 +40,11 @@ let mut guess = String::new();
 - mut =&gt; in rust variables are ***immutable*** by default i.e. once u assign them u cannot change it
 - guess =&gt; variable name 
 - String::new =&gt; this creates new empty string
--
+
+### **Taking user input**
+
+```rust
+io::stdin()
+    .read_line(&mut guess)
+    .expect("Failed to read line");
+```
