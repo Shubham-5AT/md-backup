@@ -11,4 +11,10 @@ cover: https://picsum.photos/seed/lzpmofgr/1800/1200
 rustc hello.rs --edition 2024
 ```
 
-2.
+2. using **cargo**
+
+- commands
+
+```rust
+
+```
