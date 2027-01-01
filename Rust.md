@@ -19,7 +19,8 @@ rustc hello.rs --edition 2024
 # build new cargo
 cargo new hello_cargo
 
-#check cargo before 
+#check cargo before compiling
+cargo check
 
 # to run
 cargo run
