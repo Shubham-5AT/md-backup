@@ -11,3 +11,9 @@ icon: ✍️
 2. never seen **encouragement from Ai** 
    1. it will always praise ur work
    2. ask for weakness and poor structure and unclear sentences
+
+
+
+### What should u actually use AI for??
+
+1.
