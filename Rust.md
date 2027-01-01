@@ -29,4 +29,11 @@ cargo run
 ## Guessing Game
 
 - use ***std::io -&gt; standard library for input and output***
-- ***creating variables -***
+- ***creating variables -&gt;***
+
+```rust
+let mut guess = String::new();
+```
+
+- let =&gt;Used to declare a variable.
+- mut =&gt;
