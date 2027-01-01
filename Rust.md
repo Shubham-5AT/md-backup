@@ -5,4 +5,10 @@ cover: https://picsum.photos/seed/lzpmofgr/1800/1200
 ---
 2 Methods to create - 
 
-1.
+1. using rustc
+
+```rust
+rustc hello.rs --edition 2024
+```
+
+2.
