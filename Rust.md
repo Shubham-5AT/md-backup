@@ -16,7 +16,10 @@ rustc hello.rs --edition 2024
 - commands
 
 ```rust
+# build new cargo
 cargo new hello_cargo
+
+#check cargo before 
 
 # to run
 cargo run
