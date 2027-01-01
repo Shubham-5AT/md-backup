@@ -37,4 +37,6 @@ let mut guess = String::new();
 
 - let =&gt;Used to declare a variable.
 - mut =&gt; in rust variables are ***immutable*** by default i.e. once u assign them u cannot change it
+- guess =&gt; variable name 
+- String::new =&gt; this creates new empty string
 -
